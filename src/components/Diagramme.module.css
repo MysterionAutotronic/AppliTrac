@@ -1,0 +1,40 @@
+.diagramm {
+  --bewerbungen: light-dark(#666666, #9c9c9c);
+  --einladung: light-dark(#ee7fac, #e24d8b);
+  --eingestellt: light-dark(#00b894, #00a888);
+  --gespraech: light-dark(#257de0, #338ced);
+  --absage: light-dark(#f47230, #e76624);
+  --andere: light-dark(#6a4ce2, #9887ef);
+  --offen: light-dark(#8a8a8a, #858585);
+
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.diagramm text {
+  fill: var(--mantine-color-text);
+  font-size: 14px;
+  /* Rand in Hintergrundfarbe hält die Schrift über den Flächen lesbar */
+  paint-order: stroke;
+  stroke: var(--mantine-color-body);
+  stroke-width: 4px;
+}
+
+.diagramm .gross {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.fluss {
+  fill: none;
+  stroke-opacity: 0.4;
+}
+
+.fluss:hover {
+  stroke-opacity: 0.65;
+}
+
+.segment:hover {
+  opacity: 0.8;
+}
